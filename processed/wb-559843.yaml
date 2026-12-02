@@ -14,12 +14,11 @@ inelig_flg: X
 debar_from_date: '2021-03-12'
 debar_to_date: '2028-02-08'
 debar_reason: 'Cross Debarment: IDB'
-add_supp_info: "(河南乾坤路桥工程有限公司)"
 supp_elig_stat: X-DEBARRED
 crpd_match: N
 crpd_stat: CLEARED
 elig_stat: X-DEBARRED
 rechk_ind: N
 create_user: WB512594
-create_date: '2019-09-25T00:00:00.000Z'
-create_time: '1900-01-01T13:18:36.000Z'
+create_date: '2021-03-12T00:00:00.000Z'
+create_time: '1900-01-01T10:37:52.000Z'

@@ -1,0 +1,25 @@
+---
+mandt: '300'
+supp_id: 1117175
+supp_name: MR. KAZI SHAMIMUZZAMAN KANCHON
+supp_type_code: I
+entity_type: person
+land1: BD
+country_name: Bangladesh
+supp_city: DHAKA-1216
+supp_addr: K/6, EXTENSION PALLABI, MIRPUR
+legacy_flg: N
+un_supp_flg: N
+inelig_flg: D
+debar_from_date: '2026-11-30'
+debar_to_date: '2028-11-29'
+debar_reason: Obstructive Practice
+add_supp_info: "*744"
+supp_elig_stat: DEBARRED
+crpd_match: N
+crpd_stat: CLEARED
+elig_stat: DEBARRED
+rechk_ind: N
+create_user: WB598563
+create_date: '2026-08-19T00:00:00.000Z'
+create_time: '1900-01-01T12:21:17.000Z'
