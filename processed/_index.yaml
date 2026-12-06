@@ -1,9 +1,9 @@
 ---
 source: wb
-count: 1546
-fetched_at: '2026-12-05T16:08:31Z'
+count: 1545
+fetched_at: '2026-12-06T16:10:48Z'
 schema: ammitto:sources:wb:v1
-pruned: 2
+pruned: 3
 files:
 - wb-1000672.yaml
 - wb-1000673.yaml
@@ -1111,7 +1111,6 @@ files:
 - wb-732541.yaml
 - wb-732542.yaml
 - wb-732543.yaml
-- wb-734053.yaml
 - wb-734646.yaml
 - wb-743619.yaml
 - wb-744423.yaml
