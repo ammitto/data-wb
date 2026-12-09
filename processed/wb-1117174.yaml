@@ -15,13 +15,14 @@ inelig_flg: D
 debar_from_date: '2026-11-30'
 debar_to_date: '2028-11-29'
 debar_reason: Fraudulent and Obstructive Practices
-add_supp_info: "(Reg. No: IGJ1875964) *720"
+add_supp_info: "*743"
 supp_elig_stat: DEBARRED
 crpd_match: N
 crpd_stat: CLEARED
 elig_stat: DEBARRED
+parent: N
 rechk_ind: N
-create_user: WB598563
+create_user: '9000101221'
 create_user_name: Md. Samsul Arefin
-create_date: '2026-05-26T00:00:00.000Z'
-create_time: '1900-01-01T16:54:38.000Z'
+create_date: '2020-06-25T00:00:00.000Z'
+create_time: '1900-01-01T06:19:02.000Z'
