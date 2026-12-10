@@ -1,9 +1,9 @@
 ---
 source: wb
-count: 1541
-fetched_at: '2026-12-09T22:08:11Z'
+count: 1519
+fetched_at: '2026-12-10T23:46:51Z'
 schema: ammitto:sources:wb:v1
-pruned: 7
+pruned: 29
 files:
 - wb-1000672.yaml
 - wb-1000673.yaml
@@ -29,27 +29,6 @@ files:
 - wb-1043837.yaml
 - wb-1043838.yaml
 - wb-1043839.yaml
-- wb-1044538.yaml
-- wb-1044539.yaml
-- wb-1044540.yaml
-- wb-1044551.yaml
-- wb-1044552.yaml
-- wb-1044553.yaml
-- wb-1044554.yaml
-- wb-1044555.yaml
-- wb-1044556.yaml
-- wb-1044557.yaml
-- wb-1044558.yaml
-- wb-1044559.yaml
-- wb-1044560.yaml
-- wb-1044561.yaml
-- wb-1044562.yaml
-- wb-1044563.yaml
-- wb-1044565.yaml
-- wb-1044567.yaml
-- wb-1044568.yaml
-- wb-1044570.yaml
-- wb-1044572.yaml
 - wb-1044596.yaml
 - wb-10446.yaml
 - wb-1046181.yaml
@@ -869,7 +848,6 @@ files:
 - wb-477372.yaml
 - wb-477373.yaml
 - wb-481205.yaml
-- wb-483058.yaml
 - wb-485194.yaml
 - wb-485195.yaml
 - wb-488317.yaml
