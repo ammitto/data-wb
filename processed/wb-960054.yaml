@@ -14,7 +14,6 @@ inelig_flg: X
 debar_from_date: '2022-03-18'
 debar_to_date: '2999-12-31'
 debar_reason: 'Cross Debarment: IDB'
-add_supp_info: 北京天嘉建筑工程有限公司
 supp_elig_stat: X-DEBARRED
 crpd_match: N
 crpd_stat: CLEARED
@@ -23,5 +22,5 @@ ineligibly_status: Permanent
 aml_entr_ind: S
 rechk_ind: N
 create_user: WB630956
-create_date: '2024-08-22T00:00:00.000Z'
-create_time: '1900-01-01T13:25:29.000Z'
+create_date: '2025-03-24T00:00:00.000Z'
+create_time: '1900-01-01T14:13:47.000Z'
