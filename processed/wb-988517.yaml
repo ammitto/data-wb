@@ -11,14 +11,16 @@ supp_addr: SAN SOUCI, CASTRIES ST. LUCIA. BONNE TERRE, P.O. BOX 1865
 legacy_flg: N
 un_supp_flg: N
 inelig_flg: D
+debar_type: O
 debar_from_date: '2025-06-17'
-debar_to_date: '2026-12-16'
+debar_to_date: '2999-12-31'
 debar_reason: Fraudulent Practices
 add_supp_info: "*695"
 supp_elig_stat: DEBARRED
 crpd_match: N
 crpd_stat: CLEARED
 elig_stat: DEBARRED
+ineligibly_status: Ongoing
 rechk_ind: N
 create_user: WB630956
 create_date: '2025-06-17T00:00:00.000Z'
