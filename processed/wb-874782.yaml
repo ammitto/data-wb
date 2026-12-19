@@ -16,14 +16,24 @@ inelig_flg: D
 debar_from_date: '2024-07-09'
 debar_to_date: '2029-12-08'
 debar_reason: Fraudulent, Corrupt, and Obstructive Practices
-add_supp_info: "*668"
+add_supp_info: "*669"
 supp_elig_stat: DEBARRED
 crpd_match: N
 crpd_stat: CLEARED
 elig_stat: DEBARRED
+register_id: '47145'
 parent: N
 rechk_ind: N
-create_user: WB598563
+create_user: '9000072231'
 create_user_name: ANDI BATARA TOJA
-create_date: '2024-07-09T00:00:00.000Z'
-create_time: '1900-01-01T12:23:00.000Z'
+create_date: '2020-01-22T00:00:00.000Z'
+create_time: '1900-01-01T00:53:23.000Z'
+DNB_ID:
+DNB_PAR_ID:
+DNB_ULTM_ID:
+CRIS_SUPP_ID: 0
+UPD_USER: INT-PSGEN
+UPD_DATE: '2026-12-19T00:00:00.000Z'
+UPD_TIME: '1900-01-01T00:00:16.000Z'
+UPD_USER_NAME: ANDI BATARA TOJA
+LAST_REFRESH_DATE: '2026-12-19T07:00:07.049Z'
