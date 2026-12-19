@@ -14,12 +14,21 @@ inelig_flg: D
 debar_from_date: '2024-03-26'
 debar_to_date: '2027-10-20'
 debar_reason: Fraudulent Practices
-add_supp_info: "*655"
+add_supp_info: "*695"
 supp_elig_stat: DEBARRED
 crpd_match: N
 crpd_stat: CLEARED
 elig_stat: DEBARRED
 rechk_ind: N
-create_user: WB583591
-create_date: '2024-03-26T00:00:00.000Z'
-create_time: '1900-01-01T09:23:16.000Z'
+create_user: WB630956
+create_date: '2025-06-17T00:00:00.000Z'
+create_time: '1900-01-01T15:09:07.000Z'
+DNB_ID:
+DNB_PAR_ID:
+DNB_ULTM_ID:
+CRIS_SUPP_ID: 0
+UPD_USER: INT-PSGEN
+UPD_DATE: '2026-12-19T00:00:00.000Z'
+UPD_TIME: '1900-01-01T00:00:16.000Z'
+UPD_USER_NAME:
+LAST_REFRESH_DATE: '2026-12-19T07:00:07.049Z'

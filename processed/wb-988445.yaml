@@ -15,15 +15,23 @@ inelig_flg: D
 debar_from_date: '2025-06-17'
 debar_to_date: '2030-09-16'
 debar_reason: Fraudulent Practices
-add_supp_info: "(also doing business as Pars Tableau General Contracting) (Reg. No:
-  45907) *696"
+add_supp_info: "(Reg. No: 17233846) *697"
 supp_elig_stat: DEBARRED
 crpd_match: N
 crpd_stat: CLEARED
 elig_stat: DEBARRED
 parent: N
 rechk_ind: N
-create_user: '9000079443'
+create_user: WB598563
 create_user_name: Mohammad Ajmal Yousufzai
-create_date: '2019-10-31T00:00:00.000Z'
-create_time: '1900-01-01T04:50:04.000Z'
+create_date: '2025-07-07T00:00:00.000Z'
+create_time: '1900-01-01T13:22:02.000Z'
+DNB_ID:
+DNB_PAR_ID:
+DNB_ULTM_ID:
+CRIS_SUPP_ID: 0
+UPD_USER: INT-PSGEN
+UPD_DATE: '2026-12-19T00:00:00.000Z'
+UPD_TIME: '1900-01-01T00:00:16.000Z'
+UPD_USER_NAME: Mohammad Ajmal Yousufzai
+LAST_REFRESH_DATE: '2026-12-19T07:00:07.049Z'

@@ -15,13 +15,22 @@ debar_type: O
 debar_from_date: '2021-03-17'
 debar_to_date: '2999-12-31'
 debar_reason: Controlled Affiliate of a Sanctioned Entity.
-add_supp_info: "*553"
+add_supp_info: "*565"
 supp_elig_stat: DEBARRED
 crpd_match: N
 crpd_stat: CLEARED
 elig_stat: DEBARRED
 ineligibly_status: Ongoing
 rechk_ind: N
-create_user: WB448470
-create_date: '2021-03-17T00:00:00.000Z'
-create_time: '1900-01-01T12:45:11.000Z'
+create_user: WB512594
+create_date: '2020-11-13T00:00:00.000Z'
+create_time: '1900-01-01T10:00:49.000Z'
+DNB_ID:
+DNB_PAR_ID:
+DNB_ULTM_ID:
+CRIS_SUPP_ID: 0
+UPD_USER: INT-PSGEN
+UPD_DATE: '2026-12-19T00:00:00.000Z'
+UPD_TIME: '1900-01-01T00:00:16.000Z'
+UPD_USER_NAME:
+LAST_REFRESH_DATE: '2026-12-19T07:00:07.049Z'

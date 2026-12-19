@@ -14,11 +14,21 @@ inelig_flg: X
 debar_from_date: '2014-07-17'
 debar_to_date: '2027-06-23'
 debar_reason: 'Cross Debarment:  IDB'
+add_supp_info: "(TIN: 4481005504)"
 supp_elig_stat: X-DEBARRED
 crpd_match: N
 crpd_stat: CLEARED
 elig_stat: X-DEBARRED
 rechk_ind: N
-create_user: WB261225
-create_date: '2014-07-17T00:00:00.000Z'
-create_time: '1900-01-01T10:39:21.000Z'
+create_user: WB448470
+create_date: '2015-03-04T00:00:00.000Z'
+create_time: '1900-01-01T12:03:16.000Z'
+DNB_ID:
+DNB_PAR_ID:
+DNB_ULTM_ID:
+CRIS_SUPP_ID: 0
+UPD_USER: INT-PSGEN
+UPD_DATE: '2026-12-19T00:00:00.000Z'
+UPD_TIME: '1900-01-01T00:00:16.000Z'
+UPD_USER_NAME:
+LAST_REFRESH_DATE: '2026-12-19T07:00:07.049Z'
