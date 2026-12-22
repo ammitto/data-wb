@@ -14,7 +14,7 @@ debar_type: O
 debar_from_date: '2022-12-02'
 debar_to_date: '2999-12-31'
 debar_reason: Controlled Affiliate of a Sanctioned Entity.
-add_supp_info: "(内蒙古禹和建设工程有限公司)*632"
+add_supp_info: "*623"
 supp_elig_stat: DEBARRED
 crpd_match: N
 crpd_stat: CLEARED
@@ -22,14 +22,14 @@ elig_stat: DEBARRED
 ineligibly_status: Ongoing
 rechk_ind: N
 create_user: WB583591
-create_date: '2022-10-18T00:00:00.000Z'
-create_time: '1900-01-01T11:09:31.000Z'
+create_date: '2022-12-02T00:00:00.000Z'
+create_time: '1900-01-01T10:16:57.000Z'
 DNB_ID:
 DNB_PAR_ID:
 DNB_ULTM_ID:
 CRIS_SUPP_ID: 0
 UPD_USER: INT-PSGEN
-UPD_DATE: '2026-12-21T00:00:00.000Z'
-UPD_TIME: '1900-01-01T00:00:13.000Z'
+UPD_DATE: '2026-12-22T00:00:00.000Z'
+UPD_TIME: '1900-01-01T00:00:08.000Z'
 UPD_USER_NAME:
-LAST_REFRESH_DATE: '2026-12-21T10:00:04.015Z'
+LAST_REFRESH_DATE: '2026-12-22T07:00:02.696Z'
