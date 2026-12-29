@@ -15,22 +15,22 @@ debar_type: O
 debar_from_date: '2018-02-13'
 debar_to_date: '2999-12-31'
 debar_reason: Procurement Guidelines, 1.15(a)(ii)
-add_supp_info: "*420"
+add_supp_info: "*421"
 supp_elig_stat: DEBARRED
 crpd_match: N
 crpd_stat: CLEARED
 elig_stat: DEBARRED
 ineligibly_status: Ongoing
 rechk_ind: N
-create_user: WB512594
-create_date: '2017-11-13T00:00:00.000Z'
-create_time: '1900-01-01T14:08:40.000Z'
+create_user: WB486338
+create_date: '2017-11-10T00:00:00.000Z'
+create_time: '1900-01-01T15:11:40.000Z'
 DNB_ID:
 DNB_PAR_ID:
 DNB_ULTM_ID:
 CRIS_SUPP_ID: 0
 UPD_USER: INT-PSGEN
-UPD_DATE: '2026-12-28T00:00:00.000Z'
-UPD_TIME: '1900-01-01T00:00:09.000Z'
+UPD_DATE: '2026-12-29T00:00:00.000Z'
+UPD_TIME: '1900-01-01T00:00:06.000Z'
 UPD_USER_NAME:
-LAST_REFRESH_DATE: '2026-12-28T10:00:02.442Z'
+LAST_REFRESH_DATE: '2026-12-29T10:00:01.914Z'

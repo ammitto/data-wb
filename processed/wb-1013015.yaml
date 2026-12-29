@@ -14,22 +14,24 @@ inelig_flg: D
 debar_from_date: '2026-04-09'
 debar_to_date: '2027-04-08'
 debar_reason: Obstructive Practice
-add_supp_info: "*717"
+add_supp_info: "*718"
 supp_elig_stat: DEBARRED
 crpd_match: N
 crpd_stat: CLEARED
 elig_stat: DEBARRED
+register_id: XXXX
+parent: N
 rechk_ind: N
-create_user: WB630956
+create_user: '9000106179'
 create_user_name: Leonce KOINGBO
-create_date: '2025-09-11T00:00:00.000Z'
-create_time: '1900-01-01T14:42:07.000Z'
+create_date: '2022-09-20T00:00:00.000Z'
+create_time: '1900-01-01T09:52:10.000Z'
 DNB_ID:
 DNB_PAR_ID:
 DNB_ULTM_ID:
 CRIS_SUPP_ID: 0
 UPD_USER: INT-PSGEN
-UPD_DATE: '2026-12-28T00:00:00.000Z'
-UPD_TIME: '1900-01-01T00:00:09.000Z'
+UPD_DATE: '2026-12-29T00:00:00.000Z'
+UPD_TIME: '1900-01-01T00:00:06.000Z'
 UPD_USER_NAME: Leonce KOINGBO
-LAST_REFRESH_DATE: '2026-12-28T10:00:02.442Z'
+LAST_REFRESH_DATE: '2026-12-29T10:00:01.914Z'
