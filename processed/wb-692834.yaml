@@ -15,8 +15,7 @@ debar_type: O
 debar_from_date: '2018-06-13'
 debar_to_date: '2999-12-31'
 debar_reason: Jan. 2011 Procurement Guidelines, Paras. 1.16(a)(ii) & 1.16(a)(iii)
-add_supp_info: "(formerly known as Kuvasoy Tamir Kurlish LLC) (Reg. No. 200124780)
-  *444"
+add_supp_info: 九江卓泰建筑工程有限公司 *508
 supp_elig_stat: DEBARRED
 crpd_match: N
 crpd_stat: CLEARED
@@ -24,5 +23,14 @@ elig_stat: DEBARRED
 ineligibly_status: Ongoing
 rechk_ind: N
 create_user: WB448470
-create_date: '2022-09-14T00:00:00.000Z'
-create_time: '1900-01-01T13:17:27.000Z'
+create_date: '2021-07-26T00:00:00.000Z'
+create_time: '1900-01-01T12:41:17.000Z'
+DNB_ID:
+DNB_PAR_ID:
+DNB_ULTM_ID:
+CRIS_SUPP_ID: 0
+UPD_USER: INT-PSGEN
+UPD_DATE: '2027-01-02T00:00:00.000Z'
+UPD_TIME: '1900-01-01T00:00:10.000Z'
+UPD_USER_NAME:
+LAST_REFRESH_DATE: '2027-01-02T07:00:03.497Z'

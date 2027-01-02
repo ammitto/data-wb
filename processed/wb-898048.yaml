@@ -14,12 +14,21 @@ inelig_flg: D
 debar_from_date: '2024-09-22'
 debar_to_date: '2027-06-21'
 debar_reason: Corrupt Practices
-add_supp_info: "*670"
+add_supp_info: "*623 (Reg. No. 3267112)"
 supp_elig_stat: DEBARRED
 crpd_match: N
 crpd_stat: CLEARED
 elig_stat: DEBARRED
 rechk_ind: N
-create_user: WB630956
-create_date: '2024-09-23T00:00:00.000Z'
-create_time: '1900-01-01T10:34:10.000Z'
+create_user: WB448470
+create_date: '2024-04-11T00:00:00.000Z'
+create_time: '1900-01-01T19:03:27.000Z'
+DNB_ID:
+DNB_PAR_ID:
+DNB_ULTM_ID:
+CRIS_SUPP_ID: 0
+UPD_USER: INT-PSGEN
+UPD_DATE: '2027-01-02T00:00:00.000Z'
+UPD_TIME: '1900-01-01T00:00:10.000Z'
+UPD_USER_NAME:
+LAST_REFRESH_DATE: '2027-01-02T07:00:03.497Z'
